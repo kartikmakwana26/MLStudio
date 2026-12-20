@@ -1,5 +1,5 @@
 
-# Final Project - MLWorkbench — Interactive Machine Learning Training & Prediction Platform
+# Final Project - MLSudio — Interactive Machine Learning Training & Prediction Platform
 
 ## Project Overview
 
