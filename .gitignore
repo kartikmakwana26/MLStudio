@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual Environment ---
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDE Files ---
+.idea/
+.vscode/
+*.iml
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs & Temp ---
+*.log
+server.log
+*.tmp
+*.bak
+
+# --- Data & Models ---
+app.db
+*.sqlite3
+*.db
+models_storage/
+*.pkl
+*.joblib
+train_sample.csv
+
+# --- Streamlit ---
+.streamlit/
+
+# --- Testing / Reports ---
+*.pytest_cache/
+coverage/
+htmlcov/
+*.coverage
+
+# --- Notebooks ---
+*.ipynb_checkpoints/
+
+# --- Exports ---
+*.zip
+*.tar.gz
+*.rar
