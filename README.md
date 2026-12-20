@@ -1,5 +1,5 @@
 
-# Final Project - MLSudio — Interactive Machine Learning Training & Prediction Platform
+# Final Project - MLStudio — Interactive Machine Learning Training & Prediction Platform
 
 ## Project Overview
 
